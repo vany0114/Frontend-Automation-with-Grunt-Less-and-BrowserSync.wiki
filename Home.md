@@ -1,12 +1,15 @@
 <!--
   Title: Automation with Grunt and BrowserSync
-  Description: This is a lab for AngularJS, Grunt, BrowserSync, Less and more...
+  Description: The main idea is to share and explore a little bit about frontend technologies, like Grunt, to automate task like minification, compilation, unit testing and so on. Also takes a look a little example about Css pre-processors like Less and a cool tool such browserSync that it makes easier to test our changes in a real time way. BTW I took advantage for show how Angular JS works, so I use concepts like controllers, factories, directives, etc.
   Author: Geovanny Alzate Sandoval
   -->
 
 <html>
   <head>
-      <meta name='keywords' content='grunt, angular, angularjs, angular, less, browser sync, grunt task, css, css preprocessor, botstrap, npm, node js, grunt-contrib-less, grunt-contrib-concat, grunt-contrib-uglify, grunt-contrib-watch, grunt-browser-sync, Automation, BrowserSync, Automation with Grunt and BrowserSync'>
+      <meta name='keywords' content='grunt, angular, angularjs, angular, less, browser sync, grunt task, css, css preprocessor, botstrap, npm, node js, grunt-contrib-less, grunt-contrib-concat, grunt-contrib-uglify, grunt-contrib-watch, grunt-browser-sync, Automation, BrowserSync, Automation with Grunt and BrowserSync'/>
+
+<meta name='description' content='The main idea is to share and explore a little bit about frontend technologies, like Grunt, to automate task like minification, compilation, unit testing and so on. Also takes a look a little example about Css pre-processors like Less and a cool tool such browserSync that it makes easier to test our changes in a real time way. BTW I took advantage for show how Angular JS works, so I use concepts like controllers, factories, directives, etc.'/>
+
   </head>
 </html>
 
