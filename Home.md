@@ -6,7 +6,7 @@
 
 <html>
   <head>
-      <meta name='keywords' content='grunt, angular, angularjs, angular, less, browser sync, grunt task, css, css preprocessor, botstrap, npm, node js, grunt-contrib-less, grunt-contrib-concat, grunt-contrib-uglify, grunt-contrib-watch, grunt-browser-sync, Automation, BrowserSync'>
+      <meta name='keywords' content='grunt, angular, angularjs, angular, less, browser sync, grunt task, css, css preprocessor, botstrap, npm, node js, grunt-contrib-less, grunt-contrib-concat, grunt-contrib-uglify, grunt-contrib-watch, grunt-browser-sync, Automation, BrowserSync, Automation with Grunt and BrowserSync'>
   </head>
 </html>
 
